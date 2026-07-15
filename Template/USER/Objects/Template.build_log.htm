@@ -1,0 +1,208 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: ¦ÌVision V5.40.0.0
+Copyright (C) 2024 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: 42412 4221, 564, LIC=ZB4EI-TWJQR-305NC-7RX3H-0KQDH-GEB82
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Plus  Version: 5.40.0.3
+Toolchain Path:  C:\Users\lchnn\AppData\Local\Keil_v5\ARM\ARMCLANG\Bin
+C Compiler:      ArmClang.exe V6.22
+Assembler:       Armasm.exe V6.22
+Linker/Locator:  ArmLink.exe V6.22
+Library Manager: ArmAr.exe V6.22
+Hex Converter:   FromElf.exe V6.22
+CPU DLL:         SARMCM3.DLL V5.40.0.3
+Dialog DLL:      DCM.DLL V1.17.5.0
+Target DLL:      UL2CM3.DLL V1.164.11.0
+Dialog DLL:      TCM.DLL V1.56.4.0
+ 
+<h2>Project:</h2>
+D:\studenttools\Kile5\Template\USER\Template.uvprojx
+Project File Date:  05/17/2026
+
+<h2>Output:</h2>
+*** Using Compiler 'V6.22', folder: 'C:\Users\lchnn\AppData\Local\Keil_v5\ARM\ARMCLANG\Bin'
+Build target 'Template'
+../STM32F10x_FWLib/src/stm32f10x_crc.c(23): error: 'stm32f10x_crc.h' file not found
+   23 | #include "stm32f10x_crc.h"
+      |          ^~~~~~~~~~~~~~~~~
+1 error generated.
+compiling stm32f10x_crc.c...
+../STM32F10x_FWLib/src/stm32f10x_can.c(23): error: 'stm32f10x_can.h' file not found
+   23 | #include "stm32f10x_can.h"
+      |          ^~~~~~~~~~~~~~~~~
+1 error generated.
+compiling stm32f10x_can.c...
+../STM32F10x_FWLib/src/stm32f10x_exti.c(23): error: 'stm32f10x_exti.h' file not found
+   23 | #include "stm32f10x_exti.h"
+      |          ^~~~~~~~~~~~~~~~~~
+1 error generated.
+compiling stm32f10x_exti.c...
+../STM32F10x_FWLib/src/misc.c(24): error: 'misc.h' file not found
+   24 | #include "misc.h"
+      |          ^~~~~~~~
+1 error generated.
+compiling misc.c...
+../STM32F10x_FWLib/src/stm32f10x_dac.c(23): error: 'stm32f10x_dac.h' file not found
+   23 | #include "stm32f10x_dac.h"
+      |          ^~~~~~~~~~~~~~~~~
+1 error generated.
+compiling stm32f10x_dac.c...
+../STM32F10x_FWLib/src/stm32f10x_dbgmcu.c(23): error: 'stm32f10x_dbgmcu.h' file not found
+   23 | #include "stm32f10x_dbgmcu.h"
+      |          ^~~~~~~~~~~~~~~~~~~~
+1 error generated.
+compiling stm32f10x_dbgmcu.c...
+../STM32F10x_FWLib/src/stm32f10x_adc.c(23): error: 'stm32f10x_adc.h' file not found
+   23 | #include "stm32f10x_adc.h"
+      |          ^~~~~~~~~~~~~~~~~
+1 error generated.
+compiling stm32f10x_adc.c...
+../STM32F10x_FWLib/src/stm32f10x_cec.c(23): error: 'stm32f10x_cec.h' file not found
+   23 | #include "stm32f10x_cec.h"
+      |          ^~~~~~~~~~~~~~~~~
+1 error generated.
+compiling stm32f10x_cec.c...
+../STM32F10x_FWLib/src/stm32f10x_dma.c(23): error: 'stm32f10x_dma.h' file not found
+   23 | #include "stm32f10x_dma.h"
+      |          ^~~~~~~~~~~~~~~~~
+1 error generated.
+compiling stm32f10x_dma.c...
+../STM32F10x_FWLib/src/stm32f10x_bkp.c(23): error: 'stm32f10x_bkp.h' file not found
+   23 | #include "stm32f10x_bkp.h"
+      |          ^~~~~~~~~~~~~~~~~
+1 error generated.
+compiling stm32f10x_bkp.c...
+stm32f10x_it.c(25): warning: In file included from...
+.\stm32f10x_it.h(31): warning: In file included from...
+.\stm32f10x.h(478): error: 'core_cm3.h' file not found
+  478 | #include "core_cm3.h"
+      |          ^~~~~~~~~~~~
+1 error generated.
+compiling stm32f10x_it.c...
+../CORE/core_cm3.c(445): error: non-ASM statement in naked function is not supported
+  445 |   uint32_t result=0;
+      |   ^
+../CORE/core_cm3.c(442): note: attribute is here
+  442 | uint32_t __get_PSP(void) __attribute__( ( naked ) );
+      |                                           ^
+../CORE/core_cm3.c(465): error: parameter references not allowed in naked functions
+  465 |                   "BX  lr     \n\t" : : "r" (topOfProcStack) );
+      |                                              ^
+../CORE/core_cm3.c(461): note: attribute is here
+  461 | void __set_PSP(uint32_t topOfProcStack) __attribute__( ( naked ) );
+      |                                                          ^
+../CORE/core_cm3.c(479): error: non-ASM statement in naked function is not supported
+  479 |   uint32_t result=0;
+      |   ^
+../CORE/core_cm3.c(476): note: attribute is here
+  476 | uint32_t __get_MSP(void) __attribute__( ( naked ) );
+      |                                           ^
+../CORE/core_cm3.c(499): error: parameter references not allowed in naked functions
+  499 |                   "BX  lr     \n\t" : : "r" (topOfMainStack) );
+      |                                              ^
+../CORE/core_cm3.c(495): note: attribute is here
+  495 | void __set_MSP(uint32_t topOfMainStack) __attribute__( ( naked ) );
+      |                                                          ^
+4 errors generated.
+compiling core_cm3.c...
+system_stm32f10x.c(65): warning: In file included from...
+.\stm32f10x.h(478): error: 'core_cm3.h' file not found
+  478 | #include "core_cm3.h"
+      |          ^~~~~~~~~~~~
+1 error generated.
+compiling system_stm32f10x.c...
+main.c(23): warning: In file included from...
+.\stm32f10x.h(478): error: 'core_cm3.h' file not found
+  478 | #include "core_cm3.h"
+      |          ^~~~~~~~~~~~
+1 error generated.
+compiling main.c...
+assembling startup_stm32f10x_hd.s...
+../STM32F10x_FWLib/src/stm32f10x_flash.c(23): error: 'stm32f10x_flash.h' file not found
+   23 | #include "stm32f10x_flash.h"
+      |          ^~~~~~~~~~~~~~~~~~~
+1 error generated.
+compiling stm32f10x_flash.c...
+../STM32F10x_FWLib/src/stm32f10x_fsmc.c(23): error: 'stm32f10x_fsmc.h' file not found
+   23 | #include "stm32f10x_fsmc.h"
+      |          ^~~~~~~~~~~~~~~~~~
+1 error generated.
+compiling stm32f10x_fsmc.c...
+../STM32F10x_FWLib/src/stm32f10x_gpio.c(23): error: 'stm32f10x_gpio.h' file not found
+   23 | #include "stm32f10x_gpio.h"
+      |          ^~~~~~~~~~~~~~~~~~
+1 error generated.
+compiling stm32f10x_gpio.c...
+../STM32F10x_FWLib/src/stm32f10x_i2c.c(23): error: 'stm32f10x_i2c.h' file not found
+   23 | #include "stm32f10x_i2c.h"
+      |          ^~~~~~~~~~~~~~~~~
+1 error generated.
+compiling stm32f10x_i2c.c...
+../STM32F10x_FWLib/src/stm32f10x_iwdg.c(23): error: 'stm32f10x_iwdg.h' file not found
+   23 | #include "stm32f10x_iwdg.h"
+      |          ^~~~~~~~~~~~~~~~~~
+1 error generated.
+compiling stm32f10x_iwdg.c...
+../STM32F10x_FWLib/src/stm32f10x_pwr.c(23): error: 'stm32f10x_pwr.h' file not found
+   23 | #include "stm32f10x_pwr.h"
+      |          ^~~~~~~~~~~~~~~~~
+1 error generated.
+compiling stm32f10x_pwr.c...
+../STM32F10x_FWLib/src/stm32f10x_rcc.c(23): error: 'stm32f10x_rcc.h' file not found
+   23 | #include "stm32f10x_rcc.h"
+      |          ^~~~~~~~~~~~~~~~~
+1 error generated.
+compiling stm32f10x_rcc.c...
+../STM32F10x_FWLib/src/stm32f10x_rtc.c(23): error: 'stm32f10x_rtc.h' file not found
+   23 | #include "stm32f10x_rtc.h"
+      |          ^~~~~~~~~~~~~~~~~
+1 error generated.
+compiling stm32f10x_rtc.c...
+../STM32F10x_FWLib/src/stm32f10x_sdio.c(23): error: 'stm32f10x_sdio.h' file not found
+   23 | #include "stm32f10x_sdio.h"
+      |          ^~~~~~~~~~~~~~~~~~
+1 error generated.
+compiling stm32f10x_sdio.c...
+../STM32F10x_FWLib/src/stm32f10x_spi.c(23): error: 'stm32f10x_spi.h' file not found
+   23 | #include "stm32f10x_spi.h"
+      |          ^~~~~~~~~~~~~~~~~
+1 error generated.
+compiling stm32f10x_spi.c...
+../STM32F10x_FWLib/src/stm32f10x_tim.c(23): error: 'stm32f10x_tim.h' file not found
+   23 | #include "stm32f10x_tim.h"
+      |          ^~~~~~~~~~~~~~~~~
+1 error generated.
+compiling stm32f10x_tim.c...
+../STM32F10x_FWLib/src/stm32f10x_usart.c(23): error: 'stm32f10x_usart.h' file not found
+   23 | #include "stm32f10x_usart.h"
+      |          ^~~~~~~~~~~~~~~~~~~
+1 error generated.
+compiling stm32f10x_usart.c...
+../STM32F10x_FWLib/src/stm32f10x_wwdg.c(23): error: 'stm32f10x_wwdg.h' file not found
+   23 | #include "stm32f10x_wwdg.h"
+      |          ^~~~~~~~~~~~~~~~~~
+1 error generated.
+compiling stm32f10x_wwdg.c...
+".\Objects\Template.axf" - 30 Error(s), 0 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: Keil
+                https://www.keil.com/pack/Keil.STM32F1xx_DFP.2.4.1.pack
+                Keil::STM32F1xx_DFP@2.4.1
+                STMicroelectronics STM32F1 Series Device Support, Drivers and Examples
+
+<h2>Collection of Component include folders:</h2>
+  C:/Users/lchnn/AppData/Local/Arm/Packs/Keil/STM32F1xx_DFP/2.4.1/Device/Include
+
+<h2>Collection of Component Files used:</h2>
+Target not created.
+Build Time Elapsed:  00:00:01
+</pre>
+</body>
+</html>
